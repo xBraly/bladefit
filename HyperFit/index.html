@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HyperFit - Vücut Geliştirme ve Koçluk</title>
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ==================== ÜST MENÜ (her sayfada aynı) ==================== -->
+  <header>
+    <a href="index.html" class="logo">HYPER<span>FIT</span></a>
+    <nav>
+      <a href="index.html" class="aktif">Ana Sayfa</a>
+      <a href="hakkimizda.html">Hakkımızda</a>
+      <a href="programlar.html">Programlar</a>
+      <a href="paketler.html">Koçluk Paketleri</a>
+      <a href="hesaplayicilar.html">Hesaplayıcılar</a>
+      <a href="bilgi.html">Bilgi Merkezi</a>
+      <a href="iletisim.html">İletişim</a>
+    </nav>
+  </header>
+
+  <!-- ==================== SLIDER ==================== -->
+  <section class="slider">
+
+    <div class="slide aktif">
+      <div class="slide-resim">
+        <img src="img/foto1.jpg" alt="Leg press antrenmanı">
+        <img src="img/foto4.jpg" alt="Kablo antrenmanı">
+      </div>
+      <span class="arka-yazi">INTENSITY</span>
+      <div class="slide-yazi">
+        <p class="ust-baslik">Az set, maksimum efor</p>
+        <h1>Her Set <span>Tükenişe</span> Yakın</h1>
+        <p>Hacim değil, yoğunluk büyütür. Seviyene göre hazırlanmış programını seç.</p>
+        <a href="programlar.html" class="btn">Programları Gör</a>
+      </div>
+    </div>
+
+    <div class="slide">
+      <div class="slide-resim genis">
+        <img src="img/foto3.jpg" alt="Double biceps pozu">
+      </div>
+      <span class="arka-yazi">SCIENCE</span>
+      <div class="slide-yazi">
+        <p class="ust-baslik">Mekanik gerilim · RIR · Progressive overload</p>
+        <h1>Bilimle <span>Kas</span> Yap</h1>
+        <p>Kas büyümesinin ince detaylarını öğren, salondaki her dakikayı verimli kullan.</p>
+        <a href="bilgi.html" class="btn">Bilgi Merkezi</a>
+      </div>
+    </div>
+
+    <div class="slide">
+      <div class="slide-resim">
+        <img src="img/foto2.jpg" alt="Poz veren vücut geliştirmeci">
+      </div>
+      <span class="arka-yazi">COACHING</span>
+      <div class="slide-yazi">
+        <p class="ust-baslik">Kişiye özel online koçluk</p>
+        <h1>Sınırlarını <span>Birlikte</span> Zorlayalım</h1>
+        <p>Antrenman, beslenme ve supplement planın tamamen sana özel hazırlansın.</p>
+        <a href="paketler.html" class="btn">Koçluk Paketleri</a>
+      </div>
+    </div>
+
+    <button class="ok sol" onclick="slideDegistir(-1)">&#10094;</button>
+    <button class="ok sag" onclick="slideDegistir(1)">&#10095;</button>
+    <div class="noktalar">
+      <span class="nokta aktif" onclick="slideGoster(0)"></span>
+      <span class="nokta" onclick="slideGoster(1)"></span>
+      <span class="nokta" onclick="slideGoster(2)"></span>
+    </div>
+  </section>
+
+  <!-- ==================== İSTATİSTİK ŞERİDİ ==================== -->
+  <div class="serit">
+    <div><b>3</b><span>Seviyeye Özel Program</span></div>
+    <div><b>10</b><span>Hesaplayıcı</span></div>
+    <div><b>RIR</b><span>Tabanlı Antrenman</span></div>
+    <div><b>%100</b><span>Bilimsel İçerik</span></div>
+  </div>
+
+  <!-- ==================== HYPERFIT NEDİR ==================== -->
+  <section class="bolum">
+    <h2 class="baslik">HyperFit Nedir?</h2>
+    <div class="cizgi"></div>
+    <p class="aciklama">HyperFit, vücut geliştirmeyi bilimsel temellere dayanarak anlatan bir platform. Sitede seviyene uygun antrenman programını bulabilir, hesaplayıcılarla kalori ve protein ihtiyacını öğrenebilir, istersen online koçluk alabilirsin.</p>
+    <p style="text-align:center">
+      <a href="programlar.html" class="btn">Programlar</a>
+      <a href="hesaplayicilar.html" class="btn btn-cizgili">Hesaplayıcılar</a>
+    </p>
+  </section>
+
+  <!-- ==================== GALERİ ==================== -->
+  <section>
+    <div class="galeri">
+      <div class="galeri-foto"><img src="img/foto8.jpg" alt="Dorian Yates Temple Gym"><span>Disiplin</span></div>
+      <div class="galeri-foto genis"><img src="img/foto3.jpg" alt="Mike Mentzer double biceps pozu"><span>Yüksek Yoğunluk</span></div>
+      <div class="galeri-foto"><img src="img/foto4.jpg" alt="Kablo antrenmanında maksimum efor"><span>Maksimum Efor</span></div>
+    </div>
+  </section>
+
+  <!-- ==================== SEVİYENİ SEÇ ==================== -->
+  <section class="bolum koyu">
+    <h2 class="baslik">Seviyeni Seç</h2>
+    <div class="cizgi"></div>
+    <p class="aciklama">Yeni başlayan biriyle 5 yıllık sporcu aynı programı yapmamalı. Seviyene uygun programı seç.</p>
+    <div class="kartlar">
+      <div class="kart seviye-kart">
+        <span class="etiket iyi">0-1 YIL</span>
+        <h3>Başlangıç</h3>
+        <p>Haftada 3 gün Full Body. Temel hareketleri öğren, her hafta güçlen.</p>
+        <a href="programlar.html#baslangic" class="btn btn-cizgili">Programı Gör</a>
+      </div>
+      <div class="kart seviye-kart">
+        <span class="etiket orta">1-3 YIL</span>
+        <h3>Orta Seviye</h3>
+        <p>Haftada 4 gün Upper / Lower. Daha fazla hareket çeşidi, çift ilerleme.</p>
+        <a href="programlar.html#orta" class="btn btn-cizgili">Programı Gör</a>
+      </div>
+      <div class="kart seviye-kart">
+        <span class="etiket kotu" style="background-color:#e10600">3+ YIL</span>
+        <h3>İleri Seviye</h3>
+        <p>Haftada 5 gün, düşük hacim yüksek yoğunluk. Son setler tükenişe.</p>
+        <a href="programlar.html#ileri" class="btn btn-cizgili">Programı Gör</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== ÇAĞRI BANDI ==================== -->
+  <section class="cagri">
+    <h2>Hazır Program Yetmiyor mu?</h2>
+    <p>Sana özel antrenman ve beslenme planı için koçluk paketlerimize göz at.</p>
+    <a href="paketler.html" class="btn">Paketleri İncele</a>
+  </section>
+
+  <!-- ==================== FOOTER (her sayfada aynı) ==================== -->
+  <footer>
+    <div class="footer-ust">
+      <div>
+        <a href="index.html" class="logo">HYPER<span>FIT</span></a>
+        <p class="kucuk">Bilimle kas yap. RIR tabanlı antrenman, kişiye özel koçluk.</p>
+      </div>
+      <div>
+        <h3>Sayfalar</h3>
+        <a href="hakkimizda.html">Hakkımızda</a>
+        <a href="programlar.html">Programlar</a>
+        <a href="hesaplayicilar.html">Hesaplayıcılar</a>
+        <a href="bilgi.html">Bilgi Merkezi</a>
+      </div>
+      <div>
+        <h3>Paketler</h3>
+        <a href="paket-baslangic.html">Başlangıç</a>
+        <a href="paket-pro.html">Pro</a>
+        <a href="paket-elite.html">Elite</a>
+      </div>
+      <div>
+        <h3>İletişim</h3>
+        <a href="iletisim.html">📍 Bornova, İzmir</a>
+        <a href="iletisim.html">✉️ info@hyperfit.com</a>
+        <a href="iletisim.html">📞 0232 000 00 00</a>
+      </div>
+    </div>
+    <p class="footer-alt">© 2026 HyperFit · Barış Talaş</p>
+  </footer>
+  <script src="js/slider.js"></script>
+</body>
+</html>

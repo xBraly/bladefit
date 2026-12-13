@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Antrenman Programları - HyperFit</title>
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ==================== ÜST MENÜ (her sayfada aynı) ==================== -->
+  <header>
+    <a href="index.html" class="logo">HYPER<span>FIT</span></a>
+    <nav>
+      <a href="index.html">Ana Sayfa</a>
+      <a href="hakkimizda.html">Hakkımızda</a>
+      <a href="programlar.html" class="aktif">Programlar</a>
+      <a href="paketler.html">Koçluk Paketleri</a>
+      <a href="hesaplayicilar.html">Hesaplayıcılar</a>
+      <a href="bilgi.html">Bilgi Merkezi</a>
+      <a href="iletisim.html">İletişim</a>
+    </nav>
+  </header>
+
+  <!-- ==================== SAYFA BAŞLIĞI ==================== -->
+  <section class="sayfa-banner" style="background-image: url('img/programlar-banner.jpg'); background-position: center;">
+    <h1>Antrenman Programları</h1>
+    <p class="yol"><a href="index.html">Ana Sayfa</a> / Programlar</p>
+  </section>
+
+  <section class="bolum">
+    <h2 class="baslik">Seviyene Göre Program</h2>
+    <div class="cizgi"></div>
+    <p class="aciklama">Her seviyenin programı tamamen farklı: hareketler, set sayıları, tekrarlar ve yoğunluk seviyeye göre seçildi. Isınma setleri sayılmaz, yazan setler <b>çalışma setleridir</b>.</p>
+
+    <!-- Seviye sekmeleri: tıklanınca JavaScript ilgili programı gösterir -->
+    <div class="seviye-sekmeler">
+      <button class="sekme" id="sekme-baslangic" onclick="programGoster('baslangic')">Başlangıç<small>0-1 yıl · 3 gün</small></button>
+      <button class="sekme" id="sekme-orta" onclick="programGoster('orta')">Orta Seviye<small>1-3 yıl · 4 gün</small></button>
+      <button class="sekme" id="sekme-ileri" onclick="programGoster('ileri')">İleri Seviye<small>3+ yıl · 5 gün</small></button>
+    </div>
+
+    <!-- Program buraya yazılır -->
+    <div id="programAlani"></div>
+  </section>
+
+  <!-- ==================== YOĞUNLUK TEKNİKLERİ ==================== -->
+  <section class="bolum acik">
+    <h2 class="baslik">Yoğunluk Teknikleri Sözlüğü</h2>
+    <div class="cizgi"></div>
+    <p class="aciklama">İleri seviye programdaki tekniklerin anlamı. Yeni başlayanların bu tekniklere ihtiyacı yok.</p>
+
+    <details>
+      <summary>Failure (Tükeniş)</summary>
+      <p>Doğru formla bir tekrar daha yapamayacağın noktaya kadar gitmek. RIR 0 demektir. Form bozulduğu an set biter.</p>
+    </details>
+    <details>
+      <summary>Rest-Pause</summary>
+      <p>Tükenişe ulaştıktan sonra ağırlığı bırakıp 10-15 saniye dinlen, aynı ağırlıkla tükenişe kadar 2-3 tekrar daha yap. Bunu 1-2 kez tekrarla.</p>
+    </details>
+    <details>
+      <summary>Lengthened Partials (Uzamış Pozisyonda Yarım Tekrar)</summary>
+      <p>Tam tekrar yapamaz hale geldiğinde, hareketin sadece kasın en gergin olduğu alt yarısında 3-5 yarım tekrar daha yap. Örn: leg curl'de bacak açıkken, pec deck'te kollar açıkken.</p>
+    </details>
+    <details>
+      <summary>Drop Set</summary>
+      <p>Tükenişe ulaştıktan sonra ağırlığı %20-30 azalt ve hiç dinlenmeden tekrar tükenişe kadar devam et. Makinelerde pimi değiştirmek kolay olduğu için en çok orada kullanılır.</p>
+    </details>
+    <details>
+      <summary>Myo-Reps</summary>
+      <p>Tükenişe yakın bir aktivasyon setinden sonra 3-5 nefes dinlen, 3-5 tekrarlık mini setler yap. Tekrar sayısı düşene kadar devam et. Küçük kaslarda (yan omuz, kalf) çok verimlidir.</p>
+    </details>
+    <details>
+      <summary>Top Set + Back-off Set</summary>
+      <p>İlk çalışma seti günün en ağır setidir (top set). Sonraki set için ağırlığı %10 azaltıp daha fazla tekrar yaparsın (back-off). Programda "1 → F" yazıyorsa: ilk set RIR 1, son set tükenişe (F).</p>
+    </details>
+  </section>
+
+  <!-- ==================== FOOTER (her sayfada aynı) ==================== -->
+  <footer>
+    <div class="footer-ust">
+      <div>
+        <a href="index.html" class="logo">HYPER<span>FIT</span></a>
+        <p class="kucuk">Bilimle kas yap. RIR tabanlı antrenman, kişiye özel koçluk.</p>
+      </div>
+      <div>
+        <h3>Sayfalar</h3>
+        <a href="hakkimizda.html">Hakkımızda</a>
+        <a href="programlar.html">Programlar</a>
+        <a href="hesaplayicilar.html">Hesaplayıcılar</a>
+        <a href="bilgi.html">Bilgi Merkezi</a>
+      </div>
+      <div>
+        <h3>Paketler</h3>
+        <a href="paket-baslangic.html">Başlangıç</a>
+        <a href="paket-pro.html">Pro</a>
+        <a href="paket-elite.html">Elite</a>
+      </div>
+      <div>
+        <h3>İletişim</h3>
+        <a href="iletisim.html">📍 Bornova, İzmir</a>
+        <a href="iletisim.html">✉️ info@hyperfit.com</a>
+        <a href="iletisim.html">📞 0232 000 00 00</a>
+      </div>
+    </div>
+    <p class="footer-alt">© 2026 HyperFit · Barış Talaş</p>
+  </footer>
+  <script src="js/program.js"></script>
+</body>
+</html>

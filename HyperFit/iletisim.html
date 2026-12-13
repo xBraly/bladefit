@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>İletişim - HyperFit</title>
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Poppins:wght@400;600&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <!-- ==================== ÜST MENÜ (her sayfada aynı) ==================== -->
+  <header>
+    <a href="index.html" class="logo">HYPER<span>FIT</span></a>
+    <nav>
+      <a href="index.html">Ana Sayfa</a>
+      <a href="hakkimizda.html">Hakkımızda</a>
+      <a href="programlar.html">Programlar</a>
+      <a href="paketler.html">Koçluk Paketleri</a>
+      <a href="hesaplayicilar.html">Hesaplayıcılar</a>
+      <a href="bilgi.html">Bilgi Merkezi</a>
+      <a href="iletisim.html" class="aktif">İletişim</a>
+    </nav>
+  </header>
+
+  <!-- ==================== SAYFA BAŞLIĞI ==================== -->
+  <section class="sayfa-banner" style="background-image: url('img/foto8.jpg');">
+    <h1>İletişim</h1>
+    <p class="yol"><a href="index.html">Ana Sayfa</a> / İletişim</p>
+  </section>
+
+  <!-- ==================== İLETİŞİM BİLGİLERİ ==================== -->
+  <section class="bolum iletisim-bilgi">
+    <div class="kartlar">
+      <div class="kart">
+        <div class="kart-ikon">📍</div>
+        <h3>Adres</h3>
+        <p>Kazımdirik Mah.<br>Bornova / İzmir</p>
+      </div>
+      <div class="kart">
+        <div class="kart-ikon">📞</div>
+        <h3>Telefon</h3>
+        <p>0232 000 00 00<br>Hafta içi 09:00 - 18:00</p>
+      </div>
+      <div class="kart">
+        <div class="kart-ikon">✉️</div>
+        <h3>E-posta</h3>
+        <p>info@hyperfit.com<br>24 saat içinde yanıt</p>
+      </div>
+      <div class="kart">
+        <div class="kart-ikon">🕒</div>
+        <h3>Salon Saatleri</h3>
+        <p>Hafta içi 06:00 - 23:00<br>Hafta sonu 08:00 - 20:00</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== FORM ==================== -->
+  <section class="bolum koyu">
+    <h2 class="baslik">Bize Yaz</h2>
+    <div class="cizgi"></div>
+    <p class="aciklama">Sorun, önerin veya koçluk hakkında merak ettiğin bir şey varsa formu doldur.</p>
+
+    <form id="iletisimFormu" class="form-kutu">
+      <div class="form-satir">
+        <div>
+          <label>Adın Soyadın</label>
+          <input type="text" id="formAd">
+        </div>
+        <div>
+          <label>E-posta</label>
+          <input type="email" id="formMail">
+        </div>
+      </div>
+      <label>Konu</label>
+      <select id="formKonu">
+        <option>Koçluk paketleri hakkında</option>
+        <option>Antrenman programı hakkında</option>
+        <option>Öneri / Şikayet</option>
+        <option>Diğer</option>
+      </select>
+      <label>Mesajın</label>
+      <textarea id="formMesaj" rows="5"></textarea>
+      <p class="hata" id="formHata"></p>
+      <button type="submit" class="btn btn-tam">Gönder</button>
+      <p class="mesaj-basari" id="formBasari"></p>
+    </form>
+  </section>
+
+  <!-- ==================== HARİTA ==================== -->
+  <section class="bolum">
+    <h2 class="baslik">Bizi Ziyaret Et</h2>
+    <div class="cizgi"></div>
+    <!-- Google Haritalar'dan gömülü harita (iframe) -->
+    <iframe class="harita" src="https://maps.google.com/maps?q=Bornova%20%C4%B0zmir&output=embed"
+      loading="lazy"></iframe>
+  </section>
+
+  <!--  FOOTER (her sayfada aynı)  -->
+  <footer>
+    <div class="footer-ust">
+      <div>
+        <a href="index.html" class="logo">HYPER<span>FIT</span></a>
+        <p class="kucuk">Bilimle kas yap. RIR tabanlı antrenman, kişiye özel koçluk.</p>
+      </div>
+      <div>
+        <h3>Sayfalar</h3>
+        <a href="hakkimizda.html">Hakkımızda</a>
+        <a href="programlar.html">Programlar</a>
+        <a href="hesaplayicilar.html">Hesaplayıcılar</a>
+        <a href="bilgi.html">Bilgi Merkezi</a>
+      </div>
+      <div>
+        <h3>Paketler</h3>
+        <a href="paket-baslangic.html">Başlangıç</a>
+        <a href="paket-pro.html">Pro</a>
+        <a href="paket-elite.html">Elite</a>
+      </div>
+      <div>
+        <h3>İletişim</h3>
+        <a href="iletisim.html">📍 Bornova, İzmir</a>
+        <a href="iletisim.html">✉️ info@hyperfit.com</a>
+        <a href="iletisim.html">📞 0232 000 00 00</a>
+      </div>
+    </div>
+    <p class="footer-alt">© 2026 HyperFit · Barış Talaş</p>
+  </footer>
+  <script src="js/iletisim.js"></script>
+</body>
+
+</html>

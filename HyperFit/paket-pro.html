@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pro Paket - HyperFit</title>
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ==================== ÜST MENÜ (her sayfada aynı) ==================== -->
+  <header>
+    <a href="index.html" class="logo">HYPER<span>FIT</span></a>
+    <nav>
+      <a href="index.html">Ana Sayfa</a>
+      <a href="hakkimizda.html">Hakkımızda</a>
+      <a href="programlar.html">Programlar</a>
+      <a href="paketler.html" class="aktif">Koçluk Paketleri</a>
+      <a href="hesaplayicilar.html">Hesaplayıcılar</a>
+      <a href="bilgi.html">Bilgi Merkezi</a>
+      <a href="iletisim.html">İletişim</a>
+    </nav>
+  </header>
+
+  <!-- ==================== SAYFA BAŞLIĞI ==================== -->
+  <section class="sayfa-banner" style="background-image: url('img/foto4.jpg');">
+    <h1>Pro Paket</h1>
+    <p class="yol"><a href="index.html">Ana Sayfa</a> / <a href="paketler.html">Koçluk Paketleri</a> / Pro</p>
+  </section>
+
+  <section class="bolum">
+    <div class="detay">
+
+      <!-- ===== SOL: PAKET BİLGİLERİ ===== -->
+      <div class="detay-sol">
+        <h2>Paket Hakkında</h2>
+        <p><b>Gelişimini bir üst seviyeye taşımak isteyenler için en popüler paket.</b></p>
+        <p>Pro paket, antrenman ve beslenmenin tamamen birlikte planlandığı en kapsamlı standart paketimiz.</p>
+        <p>Her hafta form fotoğraflarını, kilonu ve antrenman notlarını inceliyor, programını ve beslenmeni buna göre güncelliyoruz. Hareket videolarını gönderip teknik analizi alabilirsin.</p>
+
+        <h2>Pakete Neler Dahil?</h2>
+        <ul class="tikli">
+          <li>Kişiye özel antrenman programı (RIR tabanlı)</li>
+          <li>Öğün öğün detaylı beslenme planı</li>
+          <li>Haftalık kontrol ve program güncelleme</li>
+          <li>Hareket videosu teknik analizi</li>
+          <li>Kişisel supplement rehberi</li>
+          <li>WhatsApp üzerinden destek</li>
+        </ul>
+
+        <h2>Kimler İçin?</h2>
+        <p>1 yıldan fazla antrenman yapan, gelişimi durmuş veya hızlandırmak isteyenler.</p>
+
+        <h2>Nasıl Çalışır?</h2>
+        <div class="adimlar">
+          <div class="adim"><b>1</b><p>Paketi satın al ve başvuru formunu doldur.</p></div>
+          <div class="adim"><b>2</b><p>Koçun seninle iletişime geçip bilgilerini alır.</p></div>
+          <div class="adim"><b>3</b><p>48 saat içinde programın hazır olur.</p></div>
+          <div class="adim"><b>4</b><p>Düzenli kontrollerle programın güncellenir.</p></div>
+        </div>
+      </div>
+
+      <!-- ===== SAĞ: SATIN ALMA KUTUSU ===== -->
+      <!-- data-fiyat: paketin aylık fiyatı, JavaScript buradan okur -->
+      <div class="detay-sag">
+        <div class="satin-al" id="satinAlKutusu" data-fiyat="1500">
+          <div id="siparisFormu">
+            <h3>Pro Paket</h3>
+            <p class="fiyat">₺1500<span>/ay</span></p>
+
+            <label>Süre seç</label>
+            <label class="sure-secenek">
+              <span><input type="radio" name="sure" value="1" checked> 1 Ay</span>
+            </label>
+            <label class="sure-secenek">
+              <span><input type="radio" name="sure" value="3"> 3 Ay</span>
+              <span class="indirim">%10 indirim</span>
+            </label>
+            <label class="sure-secenek">
+              <span><input type="radio" name="sure" value="6"> 6 Ay</span>
+              <span class="indirim">%20 indirim</span>
+            </label>
+
+            <label>Adın Soyadın</label>
+            <input type="text" id="musteriAd">
+            <label>E-posta</label>
+            <input type="email" id="musteriMail">
+            <label>Telefon</label>
+            <input type="tel" id="musteriTel" placeholder="05xx xxx xx xx">
+
+            <div class="toplam">
+              <span>Toplam</span>
+              <b id="toplamFiyat">₺1500</b>
+            </div>
+            <p class="hata" id="siparisHata"></p>
+            <button class="btn btn-tam" onclick="siparisVer('Pro')">Satın Al</button>
+            <p class="kucuk" style="margin-top:10px">Bu bir ödev projesidir, gerçek ödeme alınmaz.</p>
+          </div>
+
+          <!-- Sipariş tamamlanınca bu kısım görünür -->
+          <div class="basarili" id="siparisBasarili">
+            <div class="buyuk-ikon">✅</div>
+            <h3>Siparişin Alındı!</h3>
+            <p id="siparisOzet"></p>
+            <a href="index.html" class="btn">Ana Sayfaya Dön</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="cagri">
+    <h2>Diğer Paketlere de Göz At</h2>
+    <p>Hangisinin sana uygun olduğundan emin değil misin? Karşılaştırma tablosuna bak.</p>
+    <a href="paketler.html" class="btn">Tüm Paketler</a>
+  </section>
+
+  <!-- ==================== FOOTER (her sayfada aynı) ==================== -->
+  <footer>
+    <div class="footer-ust">
+      <div>
+        <a href="index.html" class="logo">HYPER<span>FIT</span></a>
+        <p class="kucuk">Bilimle kas yap. RIR tabanlı antrenman, kişiye özel koçluk.</p>
+      </div>
+      <div>
+        <h3>Sayfalar</h3>
+        <a href="hakkimizda.html">Hakkımızda</a>
+        <a href="programlar.html">Programlar</a>
+        <a href="hesaplayicilar.html">Hesaplayıcılar</a>
+        <a href="bilgi.html">Bilgi Merkezi</a>
+      </div>
+      <div>
+        <h3>Paketler</h3>
+        <a href="paket-baslangic.html">Başlangıç</a>
+        <a href="paket-pro.html">Pro</a>
+        <a href="paket-elite.html">Elite</a>
+      </div>
+      <div>
+        <h3>İletişim</h3>
+        <a href="iletisim.html">📍 Bornova, İzmir</a>
+        <a href="iletisim.html">✉️ info@hyperfit.com</a>
+        <a href="iletisim.html">📞 0232 000 00 00</a>
+      </div>
+    </div>
+    <p class="footer-alt">© 2026 HyperFit · Barış Talaş</p>
+  </footer>
+  <script src="js/paket.js"></script>
+</body>
+</html>

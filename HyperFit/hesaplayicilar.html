@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hesaplayıcılar - HyperFit</title>
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ==================== ÜST MENÜ (her sayfada aynı) ==================== -->
+  <header>
+    <a href="index.html" class="logo">HYPER<span>FIT</span></a>
+    <nav>
+      <a href="index.html">Ana Sayfa</a>
+      <a href="hakkimizda.html">Hakkımızda</a>
+      <a href="programlar.html">Programlar</a>
+      <a href="paketler.html">Koçluk Paketleri</a>
+      <a href="hesaplayicilar.html" class="aktif">Hesaplayıcılar</a>
+      <a href="bilgi.html">Bilgi Merkezi</a>
+      <a href="iletisim.html">İletişim</a>
+    </nav>
+  </header>
+
+  <!-- ==================== SAYFA BAŞLIĞI ==================== -->
+  <section class="sayfa-banner" style="background-image: url('img/foto3.jpg');">
+    <h1>Hesaplayıcılar</h1>
+    <p class="yol"><a href="index.html">Ana Sayfa</a> / Hesaplayıcılar</p>
+  </section>
+
+  <section class="bolum acik">
+    <h2 class="baslik">Fitness Hesaplayıcıları</h2>
+    <div class="cizgi"></div>
+    <p class="aciklama">Bir hesaplayıcıya tıkla, bilgilerini gir, sonucunu hemen gör.</p>
+
+    <div class="hesap-grid">
+      <div class="hesap-kart" onclick="hesaplayiciAc('yag')">
+        <div class="ikon gri">📏</div><p>Yağ Oranı</p>
+      </div>
+      <div class="hesap-kart" onclick="hesaplayiciAc('kalori')">
+        <div class="ikon kirmizi">🍽️</div><p>Günlük Kalori</p>
+      </div>
+      <div class="hesap-kart" onclick="hesaplayiciAc('tip')">
+        <div class="ikon gri">🧍</div><p>Vücut Tipi</p>
+      </div>
+      <div class="hesap-kart" onclick="hesaplayiciAc('ideal')">
+        <div class="ikon gri">⚖️</div><p>İdeal Kilo</p>
+      </div>
+      <div class="hesap-kart" onclick="hesaplayiciAc('su')">
+        <div class="ikon kirmizi">💧</div><p>Su İhtiyacı</p>
+      </div>
+      <div class="hesap-kart" onclick="hesaplayiciAc('vo2')">
+        <div class="ikon gri">🫁</div><p>VO2 Max</p>
+      </div>
+      <div class="hesap-kart" onclick="hesaplayiciAc('ffmi')">
+        <div class="ikon kirmizi">💪</div><p>FFMI</p>
+      </div>
+      <div class="hesap-kart" onclick="hesaplayiciAc('protein')">
+        <div class="ikon kirmizi">🥩</div><p>Günlük Protein</p>
+      </div>
+      <div class="hesap-kart" onclick="hesaplayiciAc('kosu')">
+        <div class="ikon gri">🏃</div><p>Yürüyüş / Koşu</p>
+      </div>
+      <div class="hesap-kart" onclick="hesaplayiciAc('rm')">
+        <div class="ikon gri">🏋️</div><p>1RM</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== HESAPLAYICI PENCERESİ (MODAL) ==================== -->
+  <!-- Tüm hesaplayıcılar burada durur, JavaScript sadece tıklananı gösterir -->
+  <div id="modal" class="modal">
+    <div class="modal-kutu">
+      <span class="kapat" onclick="modalKapat()">&times;</span>
+
+      <!-- Yağ Oranı -->
+      <div class="hesap" id="h-yag">
+        <h3>📏 Yağ Oranı (ABD Donanması Yöntemi)</h3>
+        <p class="kucuk">Ölçüleri mezura ile al. Bel ölçüsü göbek hizasından alınır.</p>
+        <label>Cinsiyet</label>
+        <select id="yagCinsiyet"><option value="erkek">Erkek</option><option value="kadin">Kadın</option></select>
+        <label>Boy (cm)</label><input type="number" id="yagBoy">
+        <label>Boyun çevresi (cm)</label><input type="number" id="yagBoyun">
+        <label>Bel çevresi (cm)</label><input type="number" id="yagBel">
+        <label>Kalça çevresi (cm) - sadece kadınlar</label><input type="number" id="yagKalca">
+        <button class="btn" onclick="yagHesapla()">Hesapla</button>
+        <div class="sonuc" id="s-yag"></div>
+      </div>
+
+      <!-- Günlük Kalori -->
+      <div class="hesap" id="h-kalori">
+        <h3>🍽️ Günlük Kalori İhtiyacı</h3>
+        <label>Cinsiyet</label>
+        <select id="kalCinsiyet"><option value="erkek">Erkek</option><option value="kadin">Kadın</option></select>
+        <label>Yaş</label><input type="number" id="kalYas">
+        <label>Boy (cm)</label><input type="number" id="kalBoy">
+        <label>Kilo (kg)</label><input type="number" id="kalKilo">
+        <label>Aktivite</label>
+        <select id="kalAktivite">
+          <option value="1.375">Haftada 1-3 gün antrenman</option>
+          <option value="1.55" selected>Haftada 3-5 gün antrenman</option>
+          <option value="1.725">Haftada 6-7 gün antrenman</option>
+        </select>
+        <button class="btn" onclick="kaloriHesapla()">Hesapla</button>
+        <div class="sonuc" id="s-kalori"></div>
+      </div>
+
+      <!-- Vücut Tipi -->
+      <div class="hesap" id="h-tip">
+        <h3>🧍 Vücut Tipi (Kemik Yapısı)</h3>
+        <p class="kucuk">Bilek çevresini, bilek kemiğinin hemen üstünden ölç.</p>
+        <label>Cinsiyet</label>
+        <select id="tipCinsiyet"><option value="erkek">Erkek</option><option value="kadin">Kadın</option></select>
+        <label>Boy (cm)</label><input type="number" id="tipBoy">
+        <label>Bilek çevresi (cm)</label><input type="number" id="tipBilek">
+        <button class="btn" onclick="tipHesapla()">Hesapla</button>
+        <div class="sonuc" id="s-tip"></div>
+      </div>
+
+      <!-- İdeal Kilo -->
+      <div class="hesap" id="h-ideal">
+        <h3>⚖️ İdeal Kilo</h3>
+        <label>Cinsiyet</label>
+        <select id="idealCinsiyet"><option value="erkek">Erkek</option><option value="kadin">Kadın</option></select>
+        <label>Boy (cm)</label><input type="number" id="idealBoy">
+        <button class="btn" onclick="idealHesapla()">Hesapla</button>
+        <div class="sonuc" id="s-ideal"></div>
+      </div>
+
+      <!-- Su İhtiyacı -->
+      <div class="hesap" id="h-su">
+        <h3>💧 Günlük Su İhtiyacı</h3>
+        <label>Kilo (kg)</label><input type="number" id="suKilo">
+        <label>Günlük antrenman süresi (dakika)</label><input type="number" id="suDakika" value="60">
+        <button class="btn" onclick="suHesapla()">Hesapla</button>
+        <div class="sonuc" id="s-su"></div>
+      </div>
+
+      <!-- VO2 Max -->
+      <div class="hesap" id="h-vo2">
+        <h3>🫁 VO2 Max (Cooper Testi)</h3>
+        <p class="kucuk">12 dakika boyunca koşabildiğin kadar koş, gittiğin mesafeyi gir.</p>
+        <label>12 dakikada koşulan mesafe (metre)</label><input type="number" id="vo2Mesafe">
+        <button class="btn" onclick="vo2Hesapla()">Hesapla</button>
+        <div class="sonuc" id="s-vo2"></div>
+      </div>
+
+      <!-- FFMI -->
+      <div class="hesap" id="h-ffmi">
+        <h3>💪 FFMI (Yağsız Kütle İndeksi)</h3>
+        <p class="kucuk">Ne kadar kaslı olduğunu ölçer. Yağ oranını bilmiyorsan önce Yağ Oranı hesaplayıcısını kullan.</p>
+        <label>Boy (cm)</label><input type="number" id="ffmiBoy">
+        <label>Kilo (kg)</label><input type="number" id="ffmiKilo">
+        <label>Yağ oranı (%)</label><input type="number" id="ffmiYag">
+        <button class="btn" onclick="ffmiHesapla()">Hesapla</button>
+        <div class="sonuc" id="s-ffmi"></div>
+      </div>
+
+      <!-- Protein -->
+      <div class="hesap" id="h-protein">
+        <h3>🥩 Günlük Protein İhtiyacı</h3>
+        <label>Kilo (kg)</label><input type="number" id="protKilo">
+        <label>Hedef</label>
+        <select id="protHedef">
+          <option value="1.6">Formu korumak</option>
+          <option value="2.0" selected>Kas kazanmak</option>
+          <option value="2.2">Yağ yakarken kas korumak</option>
+        </select>
+        <button class="btn" onclick="proteinHesapla()">Hesapla</button>
+        <div class="sonuc" id="s-protein"></div>
+      </div>
+
+      <!-- Yürüyüş / Koşu -->
+      <div class="hesap" id="h-kosu">
+        <h3>🏃 Yürüyüş / Koşu Kalori Hesabı</h3>
+        <label>Aktivite</label>
+        <select id="kosuTip">
+          <option value="3.5">Normal yürüyüş (5 km/s)</option>
+          <option value="5">Tempolu yürüyüş (6,5 km/s)</option>
+          <option value="8.3">Hafif koşu (8 km/s)</option>
+          <option value="9.8">Koşu (10 km/s)</option>
+          <option value="11.8">Hızlı koşu (12 km/s)</option>
+        </select>
+        <label>Kilo (kg)</label><input type="number" id="kosuKilo">
+        <label>Süre (dakika)</label><input type="number" id="kosuDakika">
+        <button class="btn" onclick="kosuHesapla()">Hesapla</button>
+        <div class="sonuc" id="s-kosu"></div>
+      </div>
+
+      <!-- 1RM -->
+      <div class="hesap" id="h-rm">
+        <h3>🏋️ 1RM (Tek Tekrar Maksimum)</h3>
+        <p class="kucuk">Kaldırdığın ağırlığı ve kaç tekrar yaptığını gir (en fazla 12 tekrar).</p>
+        <label>Ağırlık (kg)</label><input type="number" id="rmAgirlik">
+        <label>Tekrar sayısı</label><input type="number" id="rmTekrar">
+        <button class="btn" onclick="rmHesapla()">Hesapla</button>
+        <div class="sonuc" id="s-rm"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== FOOTER (her sayfada aynı) ==================== -->
+  <footer>
+    <div class="footer-ust">
+      <div>
+        <a href="index.html" class="logo">HYPER<span>FIT</span></a>
+        <p class="kucuk">Bilimle kas yap. RIR tabanlı antrenman, kişiye özel koçluk.</p>
+      </div>
+      <div>
+        <h3>Sayfalar</h3>
+        <a href="hakkimizda.html">Hakkımızda</a>
+        <a href="programlar.html">Programlar</a>
+        <a href="hesaplayicilar.html">Hesaplayıcılar</a>
+        <a href="bilgi.html">Bilgi Merkezi</a>
+      </div>
+      <div>
+        <h3>Paketler</h3>
+        <a href="paket-baslangic.html">Başlangıç</a>
+        <a href="paket-pro.html">Pro</a>
+        <a href="paket-elite.html">Elite</a>
+      </div>
+      <div>
+        <h3>İletişim</h3>
+        <a href="iletisim.html">📍 Bornova, İzmir</a>
+        <a href="iletisim.html">✉️ info@hyperfit.com</a>
+        <a href="iletisim.html">📞 0232 000 00 00</a>
+      </div>
+    </div>
+    <p class="footer-alt">© 2026 HyperFit · Barış Talaş</p>
+  </footer>
+  <script src="js/hesaplayicilar.js"></script>
+</body>
+</html>
